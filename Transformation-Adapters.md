@@ -15,7 +15,7 @@ Transform GPM weather netCDF4 files to rts/rti files that can be used as input f
 Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_climate.yml). A sample GPM netCDF file can be found [here](https://drive.google.com/file/d/1NQsWHwctdiF8UfMGqaxuc9lpDSVxOcvG/view).
 
 #### 2.  Topoflow4SoilWriteFunc:
-Transform GPM weather netCDF4 files to rts/rti files that can be used as input for Topoflow. 
+Transform GPM soil netCDF4 files to rts/rti files that can be used as input for Topoflow. 
 
 ##### List of parameters:
 
