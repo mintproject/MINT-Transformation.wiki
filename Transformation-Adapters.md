@@ -1,9 +1,9 @@
 #### 1.  Topoflow4ClimateWriteFunc:
 Transform GPM weather netCDF4 files to rts/rti files that can be used as input for Topoflow. 
 
-```
-List of parameters:
+##### List of parameters:
 
+```
 * input_dir: path to input directory (GPM netCDF files)
 * temp_dir: path to temporary directory
 * output_file: path to output file
