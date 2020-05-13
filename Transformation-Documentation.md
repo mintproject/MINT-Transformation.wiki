@@ -1,0 +1,15 @@
+#### 1.  Topoflow4ClimateWriteFunc:
+Transform GPM weather netCDF4 files to rts/rti files that can be used as input for Topoflow. 
+
+```
+List of parameters:
+
+* input_dir: path to input directory (_GPM_ netCDF files)
+* temp_dir: path to temporary directory
+* output_file: path to output file
+* var_name: variable name
+* DEM_bounds: bounding box
+* DEM_xres_arcsecs: x-resolution
+* DEM_yres_arcsecs: y-resolution
+```
+Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_climate.yml).
