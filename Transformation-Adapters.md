@@ -4,7 +4,7 @@ Transform GPM weather netCDF4 files to rts/rti files that can be used as input f
 ```
 List of parameters:
 
-* input_dir: path to input directory (_GPM_ netCDF files)
+* input_dir: path to input directory (GPM netCDF files)
 * temp_dir: path to temporary directory
 * output_file: path to output file
 * var_name: variable name
@@ -12,4 +12,4 @@ List of parameters:
 * DEM_xres_arcsecs: x-resolution
 * DEM_yres_arcsecs: y-resolution
 ```
-Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_climate.yml).
+Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_climate.yml). A sample GPM netCDF file can be found [here](https://drive.google.com/file/d/1NQsWHwctdiF8UfMGqaxuc9lpDSVxOcvG/view).
