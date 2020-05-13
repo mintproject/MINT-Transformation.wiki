@@ -1,5 +1,5 @@
 #### 1.  Topoflow4ClimateWriteFunc:
-Transform GPM weather netCDF4 files to rts/rti files that can be used as input for Topoflow. 
+Transform GPM weather netCDF4 files to rts/rti files that can be used as input for Topoflow. Perform cropping, regridding and resampling using GDAL.
 
 ##### List of parameters:
 
@@ -15,7 +15,7 @@ Transform GPM weather netCDF4 files to rts/rti files that can be used as input f
 Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_climate.yml). A sample GPM netCDF file can be found [here](https://drive.google.com/file/d/1NQsWHwctdiF8UfMGqaxuc9lpDSVxOcvG/view).
 
 #### 2.  Topoflow4SoilWriteFunc:
-Transform GPM soil netCDF4 files to rts/rti files that can be used as input for Topoflow. 
+Transform ISRIC soil files to rts/rti files that can be used as input for Topoflow. Perform cropping, regridding and resampling using GDAL.
 
 ##### List of parameters:
 
@@ -27,5 +27,5 @@ Transform GPM soil netCDF4 files to rts/rti files that can be used as input for 
 * DEM_xres_arcsecs: x-resolution
 * DEM_yres_arcsecs: y-resolution
 ```
-Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_soil.yml).
+Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_soil.yml). A sample ISRIC soil folder can be found [here](data.mint.isi.edu/files/raw-data/ISRIC).
 
