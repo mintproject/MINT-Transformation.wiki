@@ -7,4 +7,4 @@ Our framework also allows users to write format-independent transformation funct
 
 List of currently supported adapters can be found [here](https://github.com/mintproject/MINT-Transformation/wiki/Transformation-Adapters).
 
-The stream update version of the framework is coming soon. This update allows the pipeline to be run against large datasets of multiple TBs
+The stream version of the framework is coming soon. This update allows the pipeline to be run against large datasets of multiple TBs
