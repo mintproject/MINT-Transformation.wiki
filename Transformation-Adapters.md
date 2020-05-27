@@ -29,3 +29,17 @@ Transform ISRIC soil files to rts/rti files that can be used as input for Topofl
 ```
 Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_soil.yml). A sample ISRIC soil folder can be found [here](data.mint.isi.edu/files/raw-data/ISRIC).
 
+#### 3.  GLDAS2CyclesFunc:
+Transform GLDAS data to the input format needed for Cycles. 
+
+##### List of parameters:
+
+```
+* start_date: start date of GLDAS data
+* end_date: end date of GLDAS data
+* gldas_path: path to GLDAS data directory
+* output_prefix: prefix for output files
+* latitude: latitude (either lat/long or coord_file need to be provided)
+* longitude: longitude
+* coord_file: path to coordinate file (contains a list of lat/long for many locations)
+```
