@@ -9,4 +9,4 @@ A Python file that contains:
 ```
 jupyter nbconvert [notebook_file] --to python 
 ```
-Then write a main (wrapper) function and follow the steps above.
+Then write a main (wrapper) function and follow the requirements above.
