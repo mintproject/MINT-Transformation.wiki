@@ -28,7 +28,6 @@ def main(in_file: Path, out_file: Path, out_bounds: string, out_xres_sec: float,
         out_bounds=out_bounds,
         out_xres_sec=out_xres_sec,
         out_yres_sec=out_yres_sec,
-        ### in_nodata=None, out_nodata=None,
         RESAMPLE_ALGO="bilinear",
         REPORT=True,
     )
