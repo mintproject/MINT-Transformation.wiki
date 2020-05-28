@@ -43,3 +43,4 @@ Transform GLDAS data to the input format needed for Cycles.
 * longitude: longitude
 * coord_file: path to coordinate file (contains a list of lat/long for many locations)
 ```
+Sample configuration and input files can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/gldas2cycles). You can download the complete GLDAS dataset (2000-2019) [here](https://data.mint.isi.edu/files/raw-data/GLDAS/) to run the full transformation pipeline.
