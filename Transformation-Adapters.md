@@ -20,7 +20,7 @@ Transform ISRIC soil files to rts/rti files that can be used as input for Topofl
 ##### List of parameters:
 
 ```
-* input_dir: path to input directory (GPM netCDF files)
+* input_dir: path to input directory (ISRIC soil files)
 * output_dir: path to output directory
 * layer: soil layer
 * DEM_bounds: bounding box
