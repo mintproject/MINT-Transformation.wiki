@@ -27,7 +27,7 @@ Transform ISRIC soil files to rts/rti files that can be used as input for Topofl
 * DEM_xres_arcsecs: x-resolution
 * DEM_yres_arcsecs: y-resolution
 ```
-Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_soil.yml). A sample ISRIC soil folder can be found [here](https://data.mint.isi.edu/files/raw-data/ISRIC/).
+Sample configuration file can be found [here](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_soil.yml). A sample ISRIC soil folder can be found [here](https://drive.google.com/file/d/1of2qK2hPrZSItBgjhEHYa7TGze7OO2pK/view?usp=sharing).
 
 #### 3.  GLDAS2CyclesFunc:
 Transform GLDAS data to the input format needed for Cycles. 
