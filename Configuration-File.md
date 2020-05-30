@@ -1,6 +1,7 @@
 A configuration file is a YAML file defining a transformation pipeline including adapters and their input parameters. 
 
-The list of all options supported in MINT-Transformation's configuration file contains:
+Configuration Options:
+----------------------
 
 **version**
 
