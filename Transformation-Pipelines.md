@@ -33,7 +33,7 @@ Data transformation to generate [TopoFlow](https://github.com/peckhams/topoflow3
 #### Sample files
 * Configuration file: [Download](https://github.com/mintproject/MINT-Transformation/blob/master/examples/topoflow4/topoflow_soil.yml). 
 * Sample ISRIC SoilGrids folder: [Download](https://drive.google.com/file/d/1of2qK2hPrZSItBgjhEHYa7TGze7OO2pK/view?usp=sharing).
-* Complete ISRIC SoilGrids dataset: [Original](https://soilgrids.org/) or [MINT-Server](https://data.mint.isi.edu/files/raw-data/ISRIC/)
+* Complete ISRIC SoilGrids dataset: [Original](https://soilgrids.org/) | [MINT-Server](https://data.mint.isi.edu/files/raw-data/ISRIC/)
 
 ### 3.  GLDAS2CyclesFunc:
 Data transformation to generate [Cycles](https://github.com/PSUmodeling/Cycles)-ready input files (RTS) from [GLDAS](https://ldas.gsfc.nasa.gov/data) weather data sources
