@@ -1,7 +1,6 @@
-Requirements:
--------------
 MINT-Transformation is capable of quickly importing third-party Python transformation libraries into our system. In order to be imported, the provided libraries should follow the requirements below:
 
+### Requirements:
 * A Python file that contains:
   * Main function
   * Function description using docstring (descriptions of input and output should be included)
@@ -9,8 +8,8 @@ MINT-Transformation is capable of quickly importing third-party Python transform
   * Returned variables should be output files
 * A requirements.txt file that contains all of the package dependencies of the transformation function
 
-Example
--------
+### Example:
+
 An example main function can be written as follows:
 ```
 def main(in_file: Path, out_file: Path, out_bounds: string, out_xres_sec: float, out_yres_sec: float):
@@ -34,8 +33,7 @@ def main(in_file: Path, out_file: Path, out_bounds: string, out_xres_sec: float,
 
     return out_file
 ```
-Notebook Instruction
--------------
+### Notebook Instruction:
 If transformations are written in Jupyter notebooks, run the following commands to convert the notebook to Python script: 
 ```
 jupyter nbconvert [notebook_file] --to python 
