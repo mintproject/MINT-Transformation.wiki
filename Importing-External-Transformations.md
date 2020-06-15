@@ -30,7 +30,7 @@ def main(in_file: Path, out_file: Path, out_bounds: string, out_xres_sec: float,
         RESAMPLE_ALGO="bilinear",
         REPORT=True,
     )
-
+    ...
     return out_file
 ```
 ### Notebook Instruction:
@@ -39,3 +39,48 @@ If transformations are written in Jupyter notebooks, run the following commands 
 jupyter nbconvert [notebook_file] --to python 
 ```
 Then write a main (wrapper) function and follow the requirements above.
+
+### Pipeline Construction (Advanced):
+
+Using the transformation functions defined externally, users can a wrapper transformation adapters as follows (We use the previous function as our walkthrough example):
+- Create a Python class that inherits `dtran.ifunc.IFunc`
+- Specify the class variables `id` and `description`
+```
+id = "test_func"
+description = "An playtest adapter that does nothing"
+```
+- Specify the class variable `inputs` using the `main` function parameters and types
+```
+inputs = {
+  "infile": ArgType.FilePath,
+  "outfile": ArgType.FilePath,
+  ...
+  "out_yres_sec": ArgType.Number
+}
+```
+- Specify the class variable `outputs` using the main returning variable
+```
+outputs = {
+  "outfile": ArgType.FilePath
+}
+```
+- Define the class `__init__()` method with the same signature as the transformation function and assign the instance properties
+```
+def __init__(
+        self,
+        in_file,
+        out_file,
+        out_bounds,
+        out_xres_sec,
+        out_yres_sec,
+    )
+    self.in_file = in_file
+    self.out_file = out_file
+    ...
+    self.out_yres_sec = out_yres_sec
+```
+- Define the class `exec()` method that calls the original function
+```
+def exec(self):
+   return main(in_file=self.in_file, out_file=self.out_file, self.out_bounds, self.out_xres_sec, self.out_yres_sec)
+```
