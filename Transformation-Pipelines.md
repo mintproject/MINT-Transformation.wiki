@@ -35,7 +35,35 @@ Data transformation to generate [TopoFlow](https://github.com/peckhams/topoflow3
 * Sample ISRIC SoilGrids folder: [Download](https://drive.google.com/file/d/1of2qK2hPrZSItBgjhEHYa7TGze7OO2pK/view?usp=sharing).
 * Complete ISRIC SoilGrids dataset: [Original](https://soilgrids.org/) | [MINT-Server](https://data.mint.isi.edu/files/raw-data/ISRIC/)
 
-### 3.  GLDAS to Cycles:
+### 3.a Select Nearest GLDAS Coordinates for SoilGrids Files:
+Data transformation to generate [Cycles](https://github.com/PSUmodeling/Cycles)-ready input files (RTS) from [GLDAS](https://ldas.gsfc.nasa.gov/data) weather data sources
+
+#### List of parameters:
+
+```
+* soil_dataset_id: SoilGrids Dataset ID
+* gldas_elevation_file_path: Path to the GLDAS elevation file
+* bounding_box: Bounding box of the extracting region (Horn of Africa here)
+* num_output_files: Number of output files to create
+* output_path: Path to the output directory
+* output_prefix: Prefix to be added to the output file names
+```
+
+### 3.b Select Nearest GLDAS Coordinates for SoilGrids Files:
+Data transformation to generate [Cycles](https://github.com/PSUmodeling/Cycles)-ready input files (RTS) from [GLDAS](https://ldas.gsfc.nasa.gov/data) weather data sources
+
+#### List of parameters:
+
+```
+* gldas_dataset_id: GLDAS Dataset ID
+* gldas_soil_map_file: Path to the Coordinates Map file from Soil Coordinates to GLDAS Grid Coordinates
+* start_date: Start date to filter resources in the dataset
+* end_date: End date to filter resources in the dataset
+* batch_numdays: Number of days of GLDAS to load in one go. Keep this number higher for machines with more RAM
+* output_path: Path to the output directory
+```
+
+### 3-old.  GLDAS to Cycles (Deprecated):
 Data transformation to generate [Cycles](https://github.com/PSUmodeling/Cycles)-ready input files (RTS) from [GLDAS](https://ldas.gsfc.nasa.gov/data) weather data sources
 
 #### List of parameters:
